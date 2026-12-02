@@ -1,0 +1,2383 @@
+{
+  "name": "Algeria",
+  "slug": "algeria",
+  "iso2": "DZ",
+  "accent": "#006233",
+  "capital": "Algiers",
+  "officialName": "People's Democratic Republic of Algeria",
+  "tagline": "Algiers files of the Ghrieb government, from the biometric identity card to SONELGAZ",
+  "population": "~46 million (2025 estimate)",
+  "departmentsOnline": 25,
+  "languages": [
+    "Arabic",
+    "Tamazight"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "CNAS, CASNOS, and SONELGAZ are named instead of generic utility and health labels",
+    "The September 2025 Ghrieb remanie is the cabinet on the page, including the pharmaceutical-industry minister",
+    "All 58 wilayas are listed, including Djanet and In Salah"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-national-education",
+    "ministry-of-higher-education-and-scientific-research",
+    "ministry-of-the-interior-local-authorities-and-transport",
+    "ministry-of-justice-keeper-of-the-seals",
+    "ministry-of-finance"
+  ],
+  "nationalFocus": "Ghrieb cabinet services in Algiers: biometric identity, CNAS, SONELGAZ, the baccalauréat, and the 58 wilayas.",
+  "geo": {
+    "levels": [
+      "Wilaya",
+      "Daira",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Adrar",
+        "districts": [
+          {
+            "name": "Adrar",
+            "areas": [
+              "Adrar centre",
+              "Reggane"
+            ]
+          },
+          {
+            "name": "Reggane",
+            "areas": [
+              "Reggane centre",
+              "Adrar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chlef",
+        "districts": [
+          {
+            "name": "Chlef",
+            "areas": [
+              "Chlef centre",
+              "Ténès"
+            ]
+          },
+          {
+            "name": "Ténès",
+            "areas": [
+              "Ténès centre",
+              "Chlef"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Laghouat",
+        "districts": [
+          {
+            "name": "Laghouat",
+            "areas": [
+              "Laghouat centre",
+              "Aflou"
+            ]
+          },
+          {
+            "name": "Aflou",
+            "areas": [
+              "Aflou centre",
+              "Laghouat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oum El Bouaghi",
+        "districts": [
+          {
+            "name": "Oum El Bouaghi",
+            "areas": [
+              "Oum El Bouaghi centre",
+              "Aïn Beïda"
+            ]
+          },
+          {
+            "name": "Aïn Beïda",
+            "areas": [
+              "Aïn Beïda centre",
+              "Oum El Bouaghi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Batna",
+        "districts": [
+          {
+            "name": "Batna",
+            "areas": [
+              "Batna centre",
+              "Barika"
+            ]
+          },
+          {
+            "name": "Barika",
+            "areas": [
+              "Barika centre",
+              "Batna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Béjaïa",
+        "districts": [
+          {
+            "name": "Béjaïa",
+            "areas": [
+              "Béjaïa centre",
+              "Akbou"
+            ]
+          },
+          {
+            "name": "Akbou",
+            "areas": [
+              "Akbou centre",
+              "Béjaïa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Biskra",
+        "districts": [
+          {
+            "name": "Biskra",
+            "areas": [
+              "Biskra centre",
+              "Tolga"
+            ]
+          },
+          {
+            "name": "Tolga",
+            "areas": [
+              "Tolga centre",
+              "Biskra"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Béchar",
+        "districts": [
+          {
+            "name": "Béchar",
+            "areas": [
+              "Béchar centre",
+              "Abadla"
+            ]
+          },
+          {
+            "name": "Abadla",
+            "areas": [
+              "Abadla centre",
+              "Béchar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blida",
+        "districts": [
+          {
+            "name": "Blida",
+            "areas": [
+              "Blida centre",
+              "Boufarik"
+            ]
+          },
+          {
+            "name": "Boufarik",
+            "areas": [
+              "Boufarik centre",
+              "Blida"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bouira",
+        "districts": [
+          {
+            "name": "Bouira",
+            "areas": [
+              "Bouira centre",
+              "Lakhdaria"
+            ]
+          },
+          {
+            "name": "Lakhdaria",
+            "areas": [
+              "Lakhdaria centre",
+              "Bouira"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tamanrasset",
+        "districts": [
+          {
+            "name": "Tamanrasset",
+            "areas": [
+              "Tamanrasset centre",
+              "In Amguel"
+            ]
+          },
+          {
+            "name": "In Amguel",
+            "areas": [
+              "In Amguel centre",
+              "Tamanrasset"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tébessa",
+        "districts": [
+          {
+            "name": "Tébessa",
+            "areas": [
+              "Tébessa centre",
+              "Bir el Ater"
+            ]
+          },
+          {
+            "name": "Bir el Ater",
+            "areas": [
+              "Bir el Ater centre",
+              "Tébessa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tlemcen",
+        "districts": [
+          {
+            "name": "Tlemcen",
+            "areas": [
+              "Tlemcen centre",
+              "Maghnia"
+            ]
+          },
+          {
+            "name": "Maghnia",
+            "areas": [
+              "Maghnia centre",
+              "Tlemcen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tiaret",
+        "districts": [
+          {
+            "name": "Tiaret",
+            "areas": [
+              "Tiaret centre",
+              "Frenda"
+            ]
+          },
+          {
+            "name": "Frenda",
+            "areas": [
+              "Frenda centre",
+              "Tiaret"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tizi Ouzou",
+        "districts": [
+          {
+            "name": "Tizi Ouzou",
+            "areas": [
+              "Tizi Ouzou centre",
+              "Azazga"
+            ]
+          },
+          {
+            "name": "Azazga",
+            "areas": [
+              "Azazga centre",
+              "Tizi Ouzou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Algiers",
+        "districts": [
+          {
+            "name": "Sidi M'Hamed",
+            "areas": [
+              "Sidi M'Hamed centre",
+              "Bab El Oued"
+            ]
+          },
+          {
+            "name": "Bab El Oued",
+            "areas": [
+              "Bab El Oued centre",
+              "Sidi M'Hamed"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Djelfa",
+        "districts": [
+          {
+            "name": "Djelfa",
+            "areas": [
+              "Djelfa centre",
+              "Aïn Oussera"
+            ]
+          },
+          {
+            "name": "Aïn Oussera",
+            "areas": [
+              "Aïn Oussera centre",
+              "Djelfa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jijel",
+        "districts": [
+          {
+            "name": "Jijel",
+            "areas": [
+              "Jijel centre",
+              "El Milia"
+            ]
+          },
+          {
+            "name": "El Milia",
+            "areas": [
+              "El Milia centre",
+              "Jijel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sétif",
+        "districts": [
+          {
+            "name": "Sétif",
+            "areas": [
+              "Sétif centre",
+              "El Eulma"
+            ]
+          },
+          {
+            "name": "El Eulma",
+            "areas": [
+              "El Eulma centre",
+              "Sétif"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saïda",
+        "districts": [
+          {
+            "name": "Saïda",
+            "areas": [
+              "Saïda centre",
+              "Aïn El Hadjar"
+            ]
+          },
+          {
+            "name": "Aïn El Hadjar",
+            "areas": [
+              "Aïn El Hadjar centre",
+              "Saïda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skikda",
+        "districts": [
+          {
+            "name": "Skikda",
+            "areas": [
+              "Skikda centre",
+              "Collo"
+            ]
+          },
+          {
+            "name": "Collo",
+            "areas": [
+              "Collo centre",
+              "Skikda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sidi Bel Abbès",
+        "districts": [
+          {
+            "name": "Sidi Bel Abbès",
+            "areas": [
+              "Sidi Bel Abbès centre",
+              "Telagh"
+            ]
+          },
+          {
+            "name": "Telagh",
+            "areas": [
+              "Telagh centre",
+              "Sidi Bel Abbès"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Annaba",
+        "districts": [
+          {
+            "name": "Annaba",
+            "areas": [
+              "Annaba centre",
+              "El Bouni"
+            ]
+          },
+          {
+            "name": "El Bouni",
+            "areas": [
+              "El Bouni centre",
+              "Annaba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guelma",
+        "districts": [
+          {
+            "name": "Guelma",
+            "areas": [
+              "Guelma centre",
+              "Oued Zenati"
+            ]
+          },
+          {
+            "name": "Oued Zenati",
+            "areas": [
+              "Oued Zenati centre",
+              "Guelma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Constantine",
+        "districts": [
+          {
+            "name": "Constantine",
+            "areas": [
+              "Constantine centre",
+              "El Khroub"
+            ]
+          },
+          {
+            "name": "El Khroub",
+            "areas": [
+              "El Khroub centre",
+              "Constantine"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Médéa",
+        "districts": [
+          {
+            "name": "Médéa",
+            "areas": [
+              "Médéa centre",
+              "Berrouaghia"
+            ]
+          },
+          {
+            "name": "Berrouaghia",
+            "areas": [
+              "Berrouaghia centre",
+              "Médéa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mostaganem",
+        "districts": [
+          {
+            "name": "Mostaganem",
+            "areas": [
+              "Mostaganem centre",
+              "Aïn Tedeles"
+            ]
+          },
+          {
+            "name": "Aïn Tedeles",
+            "areas": [
+              "Aïn Tedeles centre",
+              "Mostaganem"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M'Sila",
+        "districts": [
+          {
+            "name": "M'Sila",
+            "areas": [
+              "M'Sila centre",
+              "Bou Saâda"
+            ]
+          },
+          {
+            "name": "Bou Saâda",
+            "areas": [
+              "Bou Saâda centre",
+              "M'Sila"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mascara",
+        "districts": [
+          {
+            "name": "Mascara",
+            "areas": [
+              "Mascara centre",
+              "Sig"
+            ]
+          },
+          {
+            "name": "Sig",
+            "areas": [
+              "Sig centre",
+              "Mascara"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ouargla",
+        "districts": [
+          {
+            "name": "Ouargla",
+            "areas": [
+              "Ouargla centre",
+              "Hassi Messaoud"
+            ]
+          },
+          {
+            "name": "Hassi Messaoud",
+            "areas": [
+              "Hassi Messaoud centre",
+              "Ouargla"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oran",
+        "districts": [
+          {
+            "name": "Oran",
+            "areas": [
+              "Oran centre",
+              "Bir El Djir"
+            ]
+          },
+          {
+            "name": "Bir El Djir",
+            "areas": [
+              "Bir El Djir centre",
+              "Oran"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El Bayadh",
+        "districts": [
+          {
+            "name": "El Bayadh",
+            "areas": [
+              "El Bayadh centre",
+              "Brezina"
+            ]
+          },
+          {
+            "name": "Brezina",
+            "areas": [
+              "Brezina centre",
+              "El Bayadh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Illizi",
+        "districts": [
+          {
+            "name": "Illizi",
+            "areas": [
+              "Illizi centre",
+              "In Amenas"
+            ]
+          },
+          {
+            "name": "In Amenas",
+            "areas": [
+              "In Amenas centre",
+              "Illizi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bordj Bou Arréridj",
+        "districts": [
+          {
+            "name": "Bordj Bou Arréridj",
+            "areas": [
+              "Bordj Bou Arréridj centre",
+              "Ras El Oued"
+            ]
+          },
+          {
+            "name": "Ras El Oued",
+            "areas": [
+              "Ras El Oued centre",
+              "Bordj Bou Arréridj"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boumerdès",
+        "districts": [
+          {
+            "name": "Boumerdès",
+            "areas": [
+              "Boumerdès centre",
+              "Dellys"
+            ]
+          },
+          {
+            "name": "Dellys",
+            "areas": [
+              "Dellys centre",
+              "Boumerdès"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El Tarf",
+        "districts": [
+          {
+            "name": "El Tarf",
+            "areas": [
+              "El Tarf centre",
+              "El Kala"
+            ]
+          },
+          {
+            "name": "El Kala",
+            "areas": [
+              "El Kala centre",
+              "El Tarf"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tindouf",
+        "districts": [
+          {
+            "name": "Tindouf",
+            "areas": [
+              "Tindouf centre",
+              "Oum El Assel"
+            ]
+          },
+          {
+            "name": "Oum El Assel",
+            "areas": [
+              "Oum El Assel centre",
+              "Tindouf"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tissemsilt",
+        "districts": [
+          {
+            "name": "Tissemsilt",
+            "areas": [
+              "Tissemsilt centre",
+              "Bordj Bounaama"
+            ]
+          },
+          {
+            "name": "Bordj Bounaama",
+            "areas": [
+              "Bordj Bounaama centre",
+              "Tissemsilt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El Oued",
+        "districts": [
+          {
+            "name": "El Oued",
+            "areas": [
+              "El Oued centre",
+              "Guemar"
+            ]
+          },
+          {
+            "name": "Guemar",
+            "areas": [
+              "Guemar centre",
+              "El Oued"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khenchela",
+        "districts": [
+          {
+            "name": "Khenchela",
+            "areas": [
+              "Khenchela centre",
+              "Kais"
+            ]
+          },
+          {
+            "name": "Kais",
+            "areas": [
+              "Kais centre",
+              "Khenchela"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Souk Ahras",
+        "districts": [
+          {
+            "name": "Souk Ahras",
+            "areas": [
+              "Souk Ahras centre",
+              "Sedrata"
+            ]
+          },
+          {
+            "name": "Sedrata",
+            "areas": [
+              "Sedrata centre",
+              "Souk Ahras"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tipaza",
+        "districts": [
+          {
+            "name": "Tipaza",
+            "areas": [
+              "Tipaza centre",
+              "Cherchell"
+            ]
+          },
+          {
+            "name": "Cherchell",
+            "areas": [
+              "Cherchell centre",
+              "Tipaza"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mila",
+        "districts": [
+          {
+            "name": "Mila",
+            "areas": [
+              "Mila centre",
+              "Chelghoum Laïd"
+            ]
+          },
+          {
+            "name": "Chelghoum Laïd",
+            "areas": [
+              "Chelghoum Laïd centre",
+              "Mila"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aïn Defla",
+        "districts": [
+          {
+            "name": "Aïn Defla",
+            "areas": [
+              "Aïn Defla centre",
+              "Khemis Miliana"
+            ]
+          },
+          {
+            "name": "Khemis Miliana",
+            "areas": [
+              "Khemis Miliana centre",
+              "Aïn Defla"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Naâma",
+        "districts": [
+          {
+            "name": "Naâma",
+            "areas": [
+              "Naâma centre",
+              "Mécheria"
+            ]
+          },
+          {
+            "name": "Mécheria",
+            "areas": [
+              "Mécheria centre",
+              "Naâma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aïn Témouchent",
+        "districts": [
+          {
+            "name": "Aïn Témouchent",
+            "areas": [
+              "Aïn Témouchent centre",
+              "Beni Saf"
+            ]
+          },
+          {
+            "name": "Beni Saf",
+            "areas": [
+              "Beni Saf centre",
+              "Aïn Témouchent"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ghardaïa",
+        "districts": [
+          {
+            "name": "Ghardaïa",
+            "areas": [
+              "Ghardaïa centre",
+              "Metlili"
+            ]
+          },
+          {
+            "name": "Metlili",
+            "areas": [
+              "Metlili centre",
+              "Ghardaïa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Relizane",
+        "districts": [
+          {
+            "name": "Relizane",
+            "areas": [
+              "Relizane centre",
+              "Oued Rhiou"
+            ]
+          },
+          {
+            "name": "Oued Rhiou",
+            "areas": [
+              "Oued Rhiou centre",
+              "Relizane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Timimoun",
+        "districts": [
+          {
+            "name": "Timimoun",
+            "areas": [
+              "Timimoun centre",
+              "Aougrout"
+            ]
+          },
+          {
+            "name": "Aougrout",
+            "areas": [
+              "Aougrout centre",
+              "Timimoun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bordj Badji Mokhtar",
+        "districts": [
+          {
+            "name": "Bordj Badji Mokhtar",
+            "areas": [
+              "Bordj Badji Mokhtar centre",
+              "Timiaouine"
+            ]
+          },
+          {
+            "name": "Timiaouine",
+            "areas": [
+              "Timiaouine centre",
+              "Bordj Badji Mokhtar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ouled Djellal",
+        "districts": [
+          {
+            "name": "Ouled Djellal",
+            "areas": [
+              "Ouled Djellal centre",
+              "Sidi Khaled"
+            ]
+          },
+          {
+            "name": "Sidi Khaled",
+            "areas": [
+              "Sidi Khaled centre",
+              "Ouled Djellal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Béni Abbès",
+        "districts": [
+          {
+            "name": "Béni Abbès",
+            "areas": [
+              "Béni Abbès centre",
+              "El Ouata"
+            ]
+          },
+          {
+            "name": "El Ouata",
+            "areas": [
+              "El Ouata centre",
+              "Béni Abbès"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "In Salah",
+        "districts": [
+          {
+            "name": "In Salah",
+            "areas": [
+              "In Salah centre",
+              "In Ghar"
+            ]
+          },
+          {
+            "name": "In Ghar",
+            "areas": [
+              "In Ghar centre",
+              "In Salah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "In Guezzam",
+        "districts": [
+          {
+            "name": "In Guezzam",
+            "areas": [
+              "In Guezzam centre",
+              "Tin Zaouatine"
+            ]
+          },
+          {
+            "name": "Tin Zaouatine",
+            "areas": [
+              "Tin Zaouatine centre",
+              "In Guezzam"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Touggourt",
+        "districts": [
+          {
+            "name": "Touggourt",
+            "areas": [
+              "Touggourt centre",
+              "Megarine"
+            ]
+          },
+          {
+            "name": "Megarine",
+            "areas": [
+              "Megarine centre",
+              "Touggourt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Djanet",
+        "districts": [
+          {
+            "name": "Djanet",
+            "areas": [
+              "Djanet centre",
+              "Bordj El Haouas"
+            ]
+          },
+          {
+            "name": "Bordj El Haouas",
+            "areas": [
+              "Bordj El Haouas centre",
+              "Djanet"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El M'Ghair",
+        "districts": [
+          {
+            "name": "El M'Ghair",
+            "areas": [
+              "El M'Ghair centre",
+              "Djamaa"
+            ]
+          },
+          {
+            "name": "Djamaa",
+            "areas": [
+              "Djamaa centre",
+              "El M'Ghair"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "El Meniaa",
+        "districts": [
+          {
+            "name": "El Meniaa",
+            "areas": [
+              "El Meniaa centre",
+              "Hassi Gara"
+            ]
+          },
+          {
+            "name": "Hassi Gara",
+            "areas": [
+              "Hassi Gara centre",
+              "El Meniaa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president presides over the Council of Ministers and appoints the prime minister, who directs the government day to day.",
+  "executive": "Verified 2 December 2026: President Abdelmadjid Tebboune, who also holds National Defence; Prime Minister Sifi Ghrieb, confirmed in a reshuffle on 15 September 2025. Interior is with Saïd Sayoud. Finance is with Abdelkrim Bouzred.",
+  "repoDescription": "Algeria portal for the Ghrieb cabinet in Algiers: biometric identity card, CNAS, SONELGAZ, and the National Education baccalauréat. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ghrieb_government",
+    "https://www.lexpressquotidien.dz/2025/09/15/le-president-tebboune-confirme-sifi-ghrieb-au-poste-de-premier-ministre-et-remanie-le-gouvernement/"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health in Algiers licenses public hospitals and works with CNAS for salaried workers and CASNOS for the self-employed. Mohamed Seddik Aït Messaoudène was named in the September 2025 remanie.",
+      "icon": "Stethoscope",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "CNAS care sheet",
+          "description": "CNAS care sheet is filed with Ministry of Health. The Ministry of Health in Algiers licenses public hospitals and works with CNAS for salaried workers and CASNOS for the self-employed. Mohamed Seddik Aït Messaoudène was named in the September 2025 remanie."
+        },
+        {
+          "name": "CASNOS affiliation certificate",
+          "description": "CASNOS affiliation certificate is filed with Ministry of Health. The Ministry of Health in Algiers licenses public hospitals and works with CNAS for salaried workers and CASNOS for the self-employed. Mohamed Seddik Aït Messaoudène was named in the September 2025 remanie."
+        },
+        {
+          "name": "Public hospital admission order",
+          "description": "Public hospital admission order is filed with Ministry of Health. The Ministry of Health in Algiers licenses public hospitals and works with CNAS for salaried workers and CASNOS for the self-employed. Mohamed Seddik Aït Messaoudène was named in the September 2025 remanie."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the CNAS care sheet file, so Ministry of Health sends the applicant back.",
+        "CASNOS affiliation certificate slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public hospital admission order was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Health will not open a CNAS care sheet file from a phone photo alone.",
+        "Keep the stamped receipt for CASNOS affiliation certificate with the biometric national identity card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CNAS care sheet",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CNAS care sheet",
+              "body": "The Ministry of Health in Algiers licenses public hospitals and works with CNAS for salaried workers and CASNOS for the self-employed. Mohamed Seddik Aït Messaoudène was named in the September 2025 remanie. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the CNAS care sheet form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CNAS care sheet receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-national-education",
+      "name": "Ministry of National Education",
+      "description": "National Education runs the baccalauréat and public primary and secondary schools. Mohamed Seghir Saâdaoui holds the portfolio in the Ghrieb government.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Baccalauréat inscription",
+          "description": "Baccalauréat inscription is filed with Ministry of National Education. National Education runs the baccalauréat and public primary and secondary schools. Mohamed Seghir Saâdaoui holds the portfolio in the Ghrieb government."
+        },
+        {
+          "name": "School enrolment certificate",
+          "description": "School enrolment certificate is filed with Ministry of National Education. National Education runs the baccalauréat and public primary and secondary schools. Mohamed Seghir Saâdaoui holds the portfolio in the Ghrieb government."
+        },
+        {
+          "name": "Inspectorate transfer",
+          "description": "Inspectorate transfer is filed with Ministry of National Education. National Education runs the baccalauréat and public primary and secondary schools. Mohamed Seghir Saâdaoui holds the portfolio in the Ghrieb government."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Baccalauréat inscription file, so Ministry of National Education sends the applicant back.",
+        "School enrolment certificate slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Inspectorate transfer was issued without the stamp Ministry of National Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of National Education will not open a Baccalauréat inscription file from a phone photo alone.",
+        "Keep the stamped receipt for School enrolment certificate with the biometric national identity card until Ministry of National Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Baccalauréat inscription",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Baccalauréat inscription",
+              "body": "National Education runs the baccalauréat and public primary and secondary schools. Mohamed Seghir Saâdaoui holds the portfolio in the Ghrieb government. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Baccalauréat inscription form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Baccalauréat inscription receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-higher-education-and-scientific-research",
+      "name": "Ministry of Higher Education and Scientific Research",
+      "description": "Higher Education runs university registration and research authorisations. Kamel Bidari is the minister in the Ghrieb cabinet.",
+      "icon": "University",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "University registration",
+          "description": "University registration is filed with Ministry of Higher Education and Scientific Research. Higher Education runs university registration and research authorisations. Kamel Bidari is the minister in the Ghrieb cabinet."
+        },
+        {
+          "name": "Equivalence of a foreign diploma",
+          "description": "Equivalence of a foreign diploma is filed with Ministry of Higher Education and Scientific Research. Higher Education runs university registration and research authorisations. Kamel Bidari is the minister in the Ghrieb cabinet."
+        },
+        {
+          "name": "Research laboratory authorisation",
+          "description": "Research laboratory authorisation is filed with Ministry of Higher Education and Scientific Research. Higher Education runs university registration and research authorisations. Kamel Bidari is the minister in the Ghrieb cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the University registration file, so Ministry of Higher Education and Scientific Research sends the applicant back.",
+        "Equivalence of a foreign diploma slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Research laboratory authorisation was issued without the stamp Ministry of Higher Education and Scientific Research requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Higher Education and Scientific Research will not open a University registration file from a phone photo alone.",
+        "Keep the stamped receipt for Equivalence of a foreign diploma with the biometric national identity card until Ministry of Higher Education and Scientific Research marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for University registration",
+              "body": "Higher Education runs university registration and research authorisations. Kamel Bidari is the minister in the Ghrieb cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the University registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the University registration receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-interior-local-authorities-and-transport",
+      "name": "Ministry of the Interior, Local Authorities and Transport",
+      "description": "Interior, under Saïd Sayoud, issues the biometric identity card and passport and supervises the 58 walis. Transport was attached to this portfolio in the 2025 remanie.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Biometric identity card",
+          "description": "Biometric identity card is filed with Ministry of the Interior, Local Authorities and Transport. Interior, under Saïd Sayoud, issues the biometric identity card and passport and supervises the 58 walis. Transport was attached to this portfolio in the 2025 remanie."
+        },
+        {
+          "name": "Biometric passport file",
+          "description": "Biometric passport file is filed with Ministry of the Interior, Local Authorities and Transport. Interior, under Saïd Sayoud, issues the biometric identity card and passport and supervises the 58 walis. Transport was attached to this portfolio in the 2025 remanie."
+        },
+        {
+          "name": "Wali residence certificate",
+          "description": "Wali residence certificate is filed with Ministry of the Interior, Local Authorities and Transport. Interior, under Saïd Sayoud, issues the biometric identity card and passport and supervises the 58 walis. Transport was attached to this portfolio in the 2025 remanie."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Biometric identity card file, so Ministry of the Interior, Local Authorities and Transport sends the applicant back.",
+        "Biometric passport file slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Wali residence certificate was issued without the stamp Ministry of the Interior, Local Authorities and Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of the Interior, Local Authorities and Transport will not open a Biometric identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Biometric passport file with the biometric national identity card until Ministry of the Interior, Local Authorities and Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Biometric identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Biometric identity card",
+              "body": "Interior, under Saïd Sayoud, issues the biometric identity card and passport and supervises the 58 walis. Transport was attached to this portfolio in the 2025 remanie. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Biometric identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Biometric identity card receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-keeper-of-the-seals",
+      "name": "Ministry of Justice, Keeper of the Seals",
+      "description": "The Keeper of the Seals, Lotfi Boudjemaa in the Ghrieb list, issues the criminal-record bulletin and supervises notaries.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Bulletin n°3 criminal record",
+          "description": "Bulletin n°3 criminal record is filed with Ministry of Justice, Keeper of the Seals. The Keeper of the Seals, Lotfi Boudjemaa in the Ghrieb list, issues the criminal-record bulletin and supervises notaries."
+        },
+        {
+          "name": "Notarial act copy",
+          "description": "Notarial act copy is filed with Ministry of Justice, Keeper of the Seals. The Keeper of the Seals, Lotfi Boudjemaa in the Ghrieb list, issues the criminal-record bulletin and supervises notaries."
+        },
+        {
+          "name": "Commercial court extract",
+          "description": "Commercial court extract is filed with Ministry of Justice, Keeper of the Seals. The Keeper of the Seals, Lotfi Boudjemaa in the Ghrieb list, issues the criminal-record bulletin and supervises notaries."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Bulletin n°3 criminal record file, so Ministry of Justice, Keeper of the Seals sends the applicant back.",
+        "Notarial act copy slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Commercial court extract was issued without the stamp Ministry of Justice, Keeper of the Seals requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Justice, Keeper of the Seals will not open a Bulletin n°3 criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Notarial act copy with the biometric national identity card until Ministry of Justice, Keeper of the Seals marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bulletin n°3 criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bulletin n°3 criminal record",
+              "body": "The Keeper of the Seals, Lotfi Boudjemaa in the Ghrieb list, issues the criminal-record bulletin and supervises notaries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Bulletin n°3 criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bulletin n°3 criminal record receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Finance collects taxes and customs. Abdelkrim Bouzred is the finance minister named in September 2025. The direction générale des impôts is the counter residents meet.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax identification certificate",
+          "description": "Tax identification certificate is filed with Ministry of Finance. Finance collects taxes and customs. Abdelkrim Bouzred is the finance minister named in September 2025. The direction générale des impôts is the counter residents meet."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Finance collects taxes and customs. Abdelkrim Bouzred is the finance minister named in September 2025. The direction générale des impôts is the counter residents meet."
+        },
+        {
+          "name": "Tax clearance attestation",
+          "description": "Tax clearance attestation is filed with Ministry of Finance. Finance collects taxes and customs. Abdelkrim Bouzred is the finance minister named in September 2025. The direction générale des impôts is the counter residents meet."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Tax identification certificate file, so Ministry of Finance sends the applicant back.",
+        "Customs declaration slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance attestation was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Finance will not open a Tax identification certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the biometric national identity card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax identification certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax identification certificate",
+              "body": "Finance collects taxes and customs. Abdelkrim Bouzred is the finance minister named in September 2025. The direction générale des impôts is the counter residents meet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Tax identification certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax identification certificate receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-and-renewable-energies",
+      "name": "Ministry of Energy and Renewable Energies",
+      "description": "Energy and renewable energies, under Mourad Adjal, supervises SONELGAZ and the renewable-energy files. Mines sit with a secretary of state, not this title.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "SONELGAZ subscription",
+          "description": "SONELGAZ subscription is filed with Ministry of Energy and Renewable Energies. Energy and renewable energies, under Mourad Adjal, supervises SONELGAZ and the renewable-energy files. Mines sit with a secretary of state, not this title."
+        },
+        {
+          "name": "Solar connection request",
+          "description": "Solar connection request is filed with Ministry of Energy and Renewable Energies. Energy and renewable energies, under Mourad Adjal, supervises SONELGAZ and the renewable-energy files. Mines sit with a secretary of state, not this title."
+        },
+        {
+          "name": "Energy invoice dispute",
+          "description": "Energy invoice dispute is filed with Ministry of Energy and Renewable Energies. Energy and renewable energies, under Mourad Adjal, supervises SONELGAZ and the renewable-energy files. Mines sit with a secretary of state, not this title."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the SONELGAZ subscription file, so Ministry of Energy and Renewable Energies sends the applicant back.",
+        "Solar connection request slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy invoice dispute was issued without the stamp Ministry of Energy and Renewable Energies requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Energy and Renewable Energies will not open a SONELGAZ subscription file from a phone photo alone.",
+        "Keep the stamped receipt for Solar connection request with the biometric national identity card until Ministry of Energy and Renewable Energies marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SONELGAZ subscription",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SONELGAZ subscription",
+              "body": "Energy and renewable energies, under Mourad Adjal, supervises SONELGAZ and the renewable-energy files. Mines sit with a secretary of state, not this title. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the SONELGAZ subscription form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SONELGAZ subscription receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-rural-development-and-fisheries",
+      "name": "Ministry of Agriculture, Rural Development and Fisheries",
+      "description": "Agriculture, rural development, and fisheries are one portfolio under Yacine Oualid. It covers the farmer card, veterinary papers, and fishing licences.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "Farmer card is filed with Ministry of Agriculture, Rural Development and Fisheries. Agriculture, rural development, and fisheries are one portfolio under Yacine Oualid. It covers the farmer card, veterinary papers, and fishing licences."
+        },
+        {
+          "name": "Veterinary movement permit",
+          "description": "Veterinary movement permit is filed with Ministry of Agriculture, Rural Development and Fisheries. Agriculture, rural development, and fisheries are one portfolio under Yacine Oualid. It covers the farmer card, veterinary papers, and fishing licences."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Ministry of Agriculture, Rural Development and Fisheries. Agriculture, rural development, and fisheries are one portfolio under Yacine Oualid. It covers the farmer card, veterinary papers, and fishing licences."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Farmer card file, so Ministry of Agriculture, Rural Development and Fisheries sends the applicant back.",
+        "Veterinary movement permit slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Fishing licence was issued without the stamp Ministry of Agriculture, Rural Development and Fisheries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Agriculture, Rural Development and Fisheries will not open a Farmer card file from a phone photo alone.",
+        "Keep the stamped receipt for Veterinary movement permit with the biometric national identity card until Ministry of Agriculture, Rural Development and Fisheries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer card",
+              "body": "Agriculture, rural development, and fisheries are one portfolio under Yacine Oualid. It covers the farmer card, veterinary papers, and fishing licences. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Farmer card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer card receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-religious-affairs-and-endowments",
+      "name": "Ministry of Religious Affairs and Endowments",
+      "description": "Religious Affairs and Wakfs, under Youcef Belmehdi, administers mosques, Hajj organisation papers, and religious endowments.",
+      "icon": "Landmark",
+      "accent": "#14532D",
+      "services": [
+        {
+          "name": "Hajj registration receipt",
+          "description": "Hajj registration receipt is filed with Ministry of Religious Affairs and Endowments. Religious Affairs and Wakfs, under Youcef Belmehdi, administers mosques, Hajj organisation papers, and religious endowments."
+        },
+        {
+          "name": "Mosque endowment extract",
+          "description": "Mosque endowment extract is filed with Ministry of Religious Affairs and Endowments. Religious Affairs and Wakfs, under Youcef Belmehdi, administers mosques, Hajj organisation papers, and religious endowments."
+        },
+        {
+          "name": "Imam assignment note",
+          "description": "Imam assignment note is filed with Ministry of Religious Affairs and Endowments. Religious Affairs and Wakfs, under Youcef Belmehdi, administers mosques, Hajj organisation papers, and religious endowments."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Hajj registration receipt file, so Ministry of Religious Affairs and Endowments sends the applicant back.",
+        "Mosque endowment extract slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Imam assignment note was issued without the stamp Ministry of Religious Affairs and Endowments requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Religious Affairs and Endowments will not open a Hajj registration receipt file from a phone photo alone.",
+        "Keep the stamped receipt for Mosque endowment extract with the biometric national identity card until Ministry of Religious Affairs and Endowments marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hajj registration receipt",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hajj registration receipt",
+              "body": "Religious Affairs and Wakfs, under Youcef Belmehdi, administers mosques, Hajj organisation papers, and religious endowments. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Hajj registration receipt form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hajj registration receipt receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mujahideen-and-beneficiaries",
+      "name": "Ministry of Mujahideen and Beneficiaries",
+      "description": "The mujahideen ministry, under Abdelmalek Tachrift, pays and certifies rights of war veterans and their heirs. It is a standing Algerian portfolio.",
+      "icon": "HandHeart",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Mujahid card renewal",
+          "description": "Mujahid card renewal is filed with Ministry of Mujahideen and Beneficiaries. The mujahideen ministry, under Abdelmalek Tachrift, pays and certifies rights of war veterans and their heirs. It is a standing Algerian portfolio."
+        },
+        {
+          "name": "Heir rights file",
+          "description": "Heir rights file is filed with Ministry of Mujahideen and Beneficiaries. The mujahideen ministry, under Abdelmalek Tachrift, pays and certifies rights of war veterans and their heirs. It is a standing Algerian portfolio."
+        },
+        {
+          "name": "Pension attestation",
+          "description": "Pension attestation is filed with Ministry of Mujahideen and Beneficiaries. The mujahideen ministry, under Abdelmalek Tachrift, pays and certifies rights of war veterans and their heirs. It is a standing Algerian portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Mujahid card renewal file, so Ministry of Mujahideen and Beneficiaries sends the applicant back.",
+        "Heir rights file slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Pension attestation was issued without the stamp Ministry of Mujahideen and Beneficiaries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Mujahideen and Beneficiaries will not open a Mujahid card renewal file from a phone photo alone.",
+        "Keep the stamped receipt for Heir rights file with the biometric national identity card until Ministry of Mujahideen and Beneficiaries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mujahid card renewal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Mujahid card renewal",
+              "body": "The mujahideen ministry, under Abdelmalek Tachrift, pays and certifies rights of war veterans and their heirs. It is a standing Algerian portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Mujahid card renewal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Mujahid card renewal receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-vocational-training-and-education",
+      "name": "Ministry of Vocational Training and Education",
+      "description": "Vocational training, under Nassima Arhab, runs CFPA training centres and the professional certificates employers ask for.",
+      "icon": "BookOpen",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "CFPA enrolment",
+          "description": "CFPA enrolment is filed with Ministry of Vocational Training and Education. Vocational training, under Nassima Arhab, runs CFPA training centres and the professional certificates employers ask for."
+        },
+        {
+          "name": "Professional certificate duplicate",
+          "description": "Professional certificate duplicate is filed with Ministry of Vocational Training and Education. Vocational training, under Nassima Arhab, runs CFPA training centres and the professional certificates employers ask for."
+        },
+        {
+          "name": "Apprenticeship contract",
+          "description": "Apprenticeship contract is filed with Ministry of Vocational Training and Education. Vocational training, under Nassima Arhab, runs CFPA training centres and the professional certificates employers ask for."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the CFPA enrolment file, so Ministry of Vocational Training and Education sends the applicant back.",
+        "Professional certificate duplicate slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Apprenticeship contract was issued without the stamp Ministry of Vocational Training and Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Vocational Training and Education will not open a CFPA enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Professional certificate duplicate with the biometric national identity card until Ministry of Vocational Training and Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CFPA enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CFPA enrolment",
+              "body": "Vocational training, under Nassima Arhab, runs CFPA training centres and the professional certificates employers ask for. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the CFPA enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CFPA enrolment receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-and-arts",
+      "name": "Ministry of Culture and Arts",
+      "description": "Culture and Arts, under Malika Bendouda, licenses cultural events and classifies heritage sites.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Cultural event authorisation",
+          "description": "Cultural event authorisation is filed with Ministry of Culture and Arts. Culture and Arts, under Malika Bendouda, licenses cultural events and classifies heritage sites."
+        },
+        {
+          "name": "Heritage site permit",
+          "description": "Heritage site permit is filed with Ministry of Culture and Arts. Culture and Arts, under Malika Bendouda, licenses cultural events and classifies heritage sites."
+        },
+        {
+          "name": "Artist card",
+          "description": "Artist card is filed with Ministry of Culture and Arts. Culture and Arts, under Malika Bendouda, licenses cultural events and classifies heritage sites."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Cultural event authorisation file, so Ministry of Culture and Arts sends the applicant back.",
+        "Heritage site permit slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Artist card was issued without the stamp Ministry of Culture and Arts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Culture and Arts will not open a Cultural event authorisation file from a phone photo alone.",
+        "Keep the stamped receipt for Heritage site permit with the biometric national identity card until Ministry of Culture and Arts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural event authorisation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cultural event authorisation",
+              "body": "Culture and Arts, under Malika Bendouda, licenses cultural events and classifies heritage sites. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Cultural event authorisation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cultural event authorisation receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-post-and-telecommunications",
+      "name": "Ministry of Post and Telecommunications",
+      "description": "Post and telecommunications covers Algérie Poste, Algérie Télécom, and the SIM registration rules tied to the biometric card.",
+      "icon": "Radio",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Algérie Poste account",
+          "description": "Algérie Poste account is filed with Ministry of Post and Telecommunications. Post and telecommunications covers Algérie Poste, Algérie Télécom, and the SIM registration rules tied to the biometric card."
+        },
+        {
+          "name": "SIM registration check",
+          "description": "SIM registration check is filed with Ministry of Post and Telecommunications. Post and telecommunications covers Algérie Poste, Algérie Télécom, and the SIM registration rules tied to the biometric card."
+        },
+        {
+          "name": "Telecom complaint docket",
+          "description": "Telecom complaint docket is filed with Ministry of Post and Telecommunications. Post and telecommunications covers Algérie Poste, Algérie Télécom, and the SIM registration rules tied to the biometric card."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Algérie Poste account file, so Ministry of Post and Telecommunications sends the applicant back.",
+        "SIM registration check slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Telecom complaint docket was issued without the stamp Ministry of Post and Telecommunications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Post and Telecommunications will not open a Algérie Poste account file from a phone photo alone.",
+        "Keep the stamped receipt for SIM registration check with the biometric national identity card until Ministry of Post and Telecommunications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Algérie Poste account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Algérie Poste account",
+              "body": "Post and telecommunications covers Algérie Poste, Algérie Télécom, and the SIM registration rules tied to the biometric card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Algérie Poste account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Algérie Poste account receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-solidarity-family-and-the-status-of-women",
+      "name": "Ministry of National Solidarity, Family and the Status of Women",
+      "description": "National solidarity, under Soraya Mouloudji, runs social-aid files for families and the status-of-women programmes.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Social aid application",
+          "description": "Social aid application is filed with Ministry of National Solidarity, Family and the Status of Women. National solidarity, under Soraya Mouloudji, runs social-aid files for families and the status-of-women programmes."
+        },
+        {
+          "name": "Family allowance file",
+          "description": "Family allowance file is filed with Ministry of National Solidarity, Family and the Status of Women. National solidarity, under Soraya Mouloudji, runs social-aid files for families and the status-of-women programmes."
+        },
+        {
+          "name": "Women's shelter referral",
+          "description": "Women's shelter referral is filed with Ministry of National Solidarity, Family and the Status of Women. National solidarity, under Soraya Mouloudji, runs social-aid files for families and the status-of-women programmes."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Social aid application file, so Ministry of National Solidarity, Family and the Status of Women sends the applicant back.",
+        "Family allowance file slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Women's shelter referral was issued without the stamp Ministry of National Solidarity, Family and the Status of Women requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of National Solidarity, Family and the Status of Women will not open a Social aid application file from a phone photo alone.",
+        "Keep the stamped receipt for Family allowance file with the biometric national identity card until Ministry of National Solidarity, Family and the Status of Women marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social aid application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social aid application",
+              "body": "National solidarity, under Soraya Mouloudji, runs social-aid files for families and the status-of-women programmes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Social aid application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social aid application receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry",
+      "name": "Ministry of Industry",
+      "description": "Industry, under Yahia Bachir, licenses factories and industrial zones separate from the trade ministry.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Factory operating licence",
+          "description": "Factory operating licence is filed with Ministry of Industry. Industry, under Yahia Bachir, licenses factories and industrial zones separate from the trade ministry."
+        },
+        {
+          "name": "Industrial zone plot file",
+          "description": "Industrial zone plot file is filed with Ministry of Industry. Industry, under Yahia Bachir, licenses factories and industrial zones separate from the trade ministry."
+        },
+        {
+          "name": "Local-content attestation",
+          "description": "Local-content attestation is filed with Ministry of Industry. Industry, under Yahia Bachir, licenses factories and industrial zones separate from the trade ministry."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Factory operating licence file, so Ministry of Industry sends the applicant back.",
+        "Industrial zone plot file slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Local-content attestation was issued without the stamp Ministry of Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Industry will not open a Factory operating licence file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial zone plot file with the biometric national identity card until Ministry of Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Factory operating licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Factory operating licence",
+              "body": "Industry, under Yahia Bachir, licenses factories and industrial zones separate from the trade ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Factory operating licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Factory operating licence receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-urban-planning-and-the-city",
+      "name": "Ministry of Housing, Urban Planning and the City",
+      "description": "Housing and the city, under Mohamed Tarek Belaribi, handles public-housing lists and building permits in urban communes.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Public housing application",
+          "description": "Public housing application is filed with Ministry of Housing, Urban Planning and the City. Housing and the city, under Mohamed Tarek Belaribi, handles public-housing lists and building permits in urban communes."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Housing, Urban Planning and the City. Housing and the city, under Mohamed Tarek Belaribi, handles public-housing lists and building permits in urban communes."
+        },
+        {
+          "name": "Urban plan extract",
+          "description": "Urban plan extract is filed with Ministry of Housing, Urban Planning and the City. Housing and the city, under Mohamed Tarek Belaribi, handles public-housing lists and building permits in urban communes."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Public housing application file, so Ministry of Housing, Urban Planning and the City sends the applicant back.",
+        "Building permit slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Urban plan extract was issued without the stamp Ministry of Housing, Urban Planning and the City requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Housing, Urban Planning and the City will not open a Public housing application file from a phone photo alone.",
+        "Keep the stamped receipt for Building permit with the biometric national identity card until Ministry of Housing, Urban Planning and the City marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public housing application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public housing application",
+              "body": "Housing and the city, under Mohamed Tarek Belaribi, handles public-housing lists and building permits in urban communes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Public housing application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public housing application receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-domestic-trade-and-national-market-regulation",
+      "name": "Ministry of Domestic Trade and National Market Regulation",
+      "description": "Domestic trade regulates prices and the internal market. Amel Abdellatif holds it in the Ghrieb list, separate from export promotion.",
+      "icon": "Receipt",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Price-control inspection note",
+          "description": "Price-control inspection note is filed with Ministry of Domestic Trade and National Market Regulation. Domestic trade regulates prices and the internal market. Amel Abdellatif holds it in the Ghrieb list, separate from export promotion."
+        },
+        {
+          "name": "Commercial register check",
+          "description": "Commercial register check is filed with Ministry of Domestic Trade and National Market Regulation. Domestic trade regulates prices and the internal market. Amel Abdellatif holds it in the Ghrieb list, separate from export promotion."
+        },
+        {
+          "name": "Market trader card",
+          "description": "Market trader card is filed with Ministry of Domestic Trade and National Market Regulation. Domestic trade regulates prices and the internal market. Amel Abdellatif holds it in the Ghrieb list, separate from export promotion."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Price-control inspection note file, so Ministry of Domestic Trade and National Market Regulation sends the applicant back.",
+        "Commercial register check slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Market trader card was issued without the stamp Ministry of Domestic Trade and National Market Regulation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Domestic Trade and National Market Regulation will not open a Price-control inspection note file from a phone photo alone.",
+        "Keep the stamped receipt for Commercial register check with the biometric national identity card until Ministry of Domestic Trade and National Market Regulation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Price-control inspection note",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Price-control inspection note",
+              "body": "Domestic trade regulates prices and the internal market. Amel Abdellatif holds it in the Ghrieb list, separate from export promotion. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Price-control inspection note form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Price-control inspection note receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-trade-and-export-promotion",
+      "name": "Ministry of Trade and Export Promotion",
+      "description": "Trade and export promotion, under Kamel Rezig, issues export papers and works with the CNRC trade register.",
+      "icon": "Ship",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "CNRC trade register extract",
+          "description": "CNRC trade register extract is filed with Ministry of Trade and Export Promotion. Trade and export promotion, under Kamel Rezig, issues export papers and works with the CNRC trade register."
+        },
+        {
+          "name": "Export certificate",
+          "description": "Export certificate is filed with Ministry of Trade and Export Promotion. Trade and export promotion, under Kamel Rezig, issues export papers and works with the CNRC trade register."
+        },
+        {
+          "name": "Importer card",
+          "description": "Importer card is filed with Ministry of Trade and Export Promotion. Trade and export promotion, under Kamel Rezig, issues export papers and works with the CNRC trade register."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the CNRC trade register extract file, so Ministry of Trade and Export Promotion sends the applicant back.",
+        "Export certificate slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Importer card was issued without the stamp Ministry of Trade and Export Promotion requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Trade and Export Promotion will not open a CNRC trade register extract file from a phone photo alone.",
+        "Keep the stamped receipt for Export certificate with the biometric national identity card until Ministry of Trade and Export Promotion marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CNRC trade register extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CNRC trade register extract",
+              "body": "Trade and export promotion, under Kamel Rezig, issues export papers and works with the CNRC trade register. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the CNRC trade register extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CNRC trade register extract receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-works-and-infrastructure",
+      "name": "Ministry of Public Works and Infrastructure",
+      "description": "Public works, under Abdelkader Djellaoui, contracts national roads and public buildings outside the housing ministry.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "National road damage report",
+          "description": "National road damage report is filed with Ministry of Public Works and Infrastructure. Public works, under Abdelkader Djellaoui, contracts national roads and public buildings outside the housing ministry."
+        },
+        {
+          "name": "Public works tender file",
+          "description": "Public works tender file is filed with Ministry of Public Works and Infrastructure. Public works, under Abdelkader Djellaoui, contracts national roads and public buildings outside the housing ministry."
+        },
+        {
+          "name": "Right-of-way permit",
+          "description": "Right-of-way permit is filed with Ministry of Public Works and Infrastructure. Public works, under Abdelkader Djellaoui, contracts national roads and public buildings outside the housing ministry."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the National road damage report file, so Ministry of Public Works and Infrastructure sends the applicant back.",
+        "Public works tender file slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Right-of-way permit was issued without the stamp Ministry of Public Works and Infrastructure requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Public Works and Infrastructure will not open a National road damage report file from a phone photo alone.",
+        "Keep the stamped receipt for Public works tender file with the biometric national identity card until Ministry of Public Works and Infrastructure marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National road damage report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National road damage report",
+              "body": "Public works, under Abdelkader Djellaoui, contracts national roads and public buildings outside the housing ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the National road damage report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National road damage report receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-resources",
+      "name": "Ministry of Water Resources",
+      "description": "Water resources, under Taha Derbal, covers dams, drinking-water utilities, and irrigation perimeters.",
+      "icon": "Anchor",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Drinking-water connection",
+          "description": "Drinking-water connection is filed with Ministry of Water Resources. Water resources, under Taha Derbal, covers dams, drinking-water utilities, and irrigation perimeters."
+        },
+        {
+          "name": "Irrigation turn request",
+          "description": "Irrigation turn request is filed with Ministry of Water Resources. Water resources, under Taha Derbal, covers dams, drinking-water utilities, and irrigation perimeters."
+        },
+        {
+          "name": "Dam land restriction note",
+          "description": "Dam land restriction note is filed with Ministry of Water Resources. Water resources, under Taha Derbal, covers dams, drinking-water utilities, and irrigation perimeters."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Drinking-water connection file, so Ministry of Water Resources sends the applicant back.",
+        "Irrigation turn request slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dam land restriction note was issued without the stamp Ministry of Water Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Water Resources will not open a Drinking-water connection file from a phone photo alone.",
+        "Keep the stamped receipt for Irrigation turn request with the biometric national identity card until Ministry of Water Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Drinking-water connection",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Drinking-water connection",
+              "body": "Water resources, under Taha Derbal, covers dams, drinking-water utilities, and irrigation perimeters. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Drinking-water connection form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Drinking-water connection receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-employment-and-social-security",
+      "name": "Ministry of Labour, Employment and Social Security",
+      "description": "Labour, under Abdelhak Saihi, records CNAS employment declarations and labour disputes.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "CNAS employer declaration",
+          "description": "CNAS employer declaration is filed with Ministry of Labour, Employment and Social Security. Labour, under Abdelhak Saihi, records CNAS employment declarations and labour disputes."
+        },
+        {
+          "name": "Labour inspection complaint",
+          "description": "Labour inspection complaint is filed with Ministry of Labour, Employment and Social Security. Labour, under Abdelhak Saihi, records CNAS employment declarations and labour disputes."
+        },
+        {
+          "name": "Work permit for a foreign employee",
+          "description": "Work permit for a foreign employee is filed with Ministry of Labour, Employment and Social Security. Labour, under Abdelhak Saihi, records CNAS employment declarations and labour disputes."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the CNAS employer declaration file, so Ministry of Labour, Employment and Social Security sends the applicant back.",
+        "Labour inspection complaint slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Work permit for a foreign employee was issued without the stamp Ministry of Labour, Employment and Social Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of Labour, Employment and Social Security will not open a CNAS employer declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Labour inspection complaint with the biometric national identity card until Ministry of Labour, Employment and Social Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CNAS employer declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CNAS employer declaration",
+              "body": "Labour, under Abdelhak Saihi, records CNAS employment declarations and labour disputes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the CNAS employer declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CNAS employer declaration receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-environment-and-quality-of-life",
+      "name": "Ministry of the Environment and Quality of Life",
+      "description": "Environment and quality of life, under Kaoutar Krikou, issues environmental permits and waste-operator licences.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental impact receipt",
+          "description": "Environmental impact receipt is filed with Ministry of the Environment and Quality of Life. Environment and quality of life, under Kaoutar Krikou, issues environmental permits and waste-operator licences."
+        },
+        {
+          "name": "Waste operator licence",
+          "description": "Waste operator licence is filed with Ministry of the Environment and Quality of Life. Environment and quality of life, under Kaoutar Krikou, issues environmental permits and waste-operator licences."
+        },
+        {
+          "name": "Protected species permit",
+          "description": "Protected species permit is filed with Ministry of the Environment and Quality of Life. Environment and quality of life, under Kaoutar Krikou, issues environmental permits and waste-operator licences."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Environmental impact receipt file, so Ministry of the Environment and Quality of Life sends the applicant back.",
+        "Waste operator licence slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Protected species permit was issued without the stamp Ministry of the Environment and Quality of Life requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of the Environment and Quality of Life will not open a Environmental impact receipt file from a phone photo alone.",
+        "Keep the stamped receipt for Waste operator licence with the biometric national identity card until Ministry of the Environment and Quality of Life marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental impact receipt",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental impact receipt",
+              "body": "Environment and quality of life, under Kaoutar Krikou, issues environmental permits and waste-operator licences. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Environmental impact receipt form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental impact receipt receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-knowledge-economy-start-ups-and-micro-enterprises",
+      "name": "Ministry of the Knowledge Economy, Start-ups and Micro-enterprises",
+      "description": "This portfolio, under Noureddine Ouaddah, is the start-up label desk created as a distinct ministry in the Ghrieb government.",
+      "icon": "Briefcase",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Start-up label application",
+          "description": "Start-up label application is filed with Ministry of the Knowledge Economy, Start-ups and Micro-enterprises. This portfolio, under Noureddine Ouaddah, is the start-up label desk created as a distinct ministry in the Ghrieb government."
+        },
+        {
+          "name": "Micro-enterprise card",
+          "description": "Micro-enterprise card is filed with Ministry of the Knowledge Economy, Start-ups and Micro-enterprises. This portfolio, under Noureddine Ouaddah, is the start-up label desk created as a distinct ministry in the Ghrieb government."
+        },
+        {
+          "name": "Incubator agreement",
+          "description": "Incubator agreement is filed with Ministry of the Knowledge Economy, Start-ups and Micro-enterprises. This portfolio, under Noureddine Ouaddah, is the start-up label desk created as a distinct ministry in the Ghrieb government."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Start-up label application file, so Ministry of the Knowledge Economy, Start-ups and Micro-enterprises sends the applicant back.",
+        "Micro-enterprise card slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Incubator agreement was issued without the stamp Ministry of the Knowledge Economy, Start-ups and Micro-enterprises requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of the Knowledge Economy, Start-ups and Micro-enterprises will not open a Start-up label application file from a phone photo alone.",
+        "Keep the stamped receipt for Micro-enterprise card with the biometric national identity card until Ministry of the Knowledge Economy, Start-ups and Micro-enterprises marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Start-up label application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Start-up label application",
+              "body": "This portfolio, under Noureddine Ouaddah, is the start-up label desk created as a distinct ministry in the Ghrieb government. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Start-up label application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Start-up label application receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-pharmaceutical-industry",
+      "name": "Ministry of the Pharmaceutical Industry",
+      "description": "The pharmaceutical-industry minister, Ouassim Kouidri, licenses drug plants and import lots. It is separate from the health ministry.",
+      "icon": "Stethoscope",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Drug import lot release",
+          "description": "Drug import lot release is filed with Ministry of the Pharmaceutical Industry. The pharmaceutical-industry minister, Ouassim Kouidri, licenses drug plants and import lots. It is separate from the health ministry."
+        },
+        {
+          "name": "Pharmaceutical plant licence",
+          "description": "Pharmaceutical plant licence is filed with Ministry of the Pharmaceutical Industry. The pharmaceutical-industry minister, Ouassim Kouidri, licenses drug plants and import lots. It is separate from the health ministry."
+        },
+        {
+          "name": "Shortage notification",
+          "description": "Shortage notification is filed with Ministry of the Pharmaceutical Industry. The pharmaceutical-industry minister, Ouassim Kouidri, licenses drug plants and import lots. It is separate from the health ministry."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the Drug import lot release file, so Ministry of the Pharmaceutical Industry sends the applicant back.",
+        "Pharmaceutical plant licence slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Shortage notification was issued without the stamp Ministry of the Pharmaceutical Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of the Pharmaceutical Industry will not open a Drug import lot release file from a phone photo alone.",
+        "Keep the stamped receipt for Pharmaceutical plant licence with the biometric national identity card until Ministry of the Pharmaceutical Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Drug import lot release",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Drug import lot release",
+              "body": "The pharmaceutical-industry minister, Ouassim Kouidri, licenses drug plants and import lots. It is separate from the health ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the Drug import lot release form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Drug import lot release receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defence",
+      "name": "Ministry of National Defence",
+      "description": "National Defence is held by President Tebboune himself, with General Saïd Chengriha as minister delegate. Civilian papers are limited to service and clearance letters.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "National service certificate",
+          "description": "National service certificate is filed with Ministry of National Defence. National Defence is held by President Tebboune himself, with General Saïd Chengriha as minister delegate. Civilian papers are limited to service and clearance letters."
+        },
+        {
+          "name": "Defence clearance letter",
+          "description": "Defence clearance letter is filed with Ministry of National Defence. National Defence is held by President Tebboune himself, with General Saïd Chengriha as minister delegate. Civilian papers are limited to service and clearance letters."
+        },
+        {
+          "name": "Military pension query",
+          "description": "Military pension query is filed with Ministry of National Defence. National Defence is held by President Tebboune himself, with General Saïd Chengriha as minister delegate. Civilian papers are limited to service and clearance letters."
+        }
+      ],
+      "commonIssues": [
+        "The biometric national identity card spelling does not match the National service certificate file, so Ministry of National Defence sends the applicant back.",
+        "Defence clearance letter slots in Algiers fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Military pension query was issued without the stamp Ministry of National Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original biometric national identity card. Ministry of National Defence will not open a National service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance letter with the biometric national identity card until Ministry of National Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National service certificate",
+              "body": "National Defence is held by President Tebboune himself, with General Saïd Chengriha as minister delegate. Civilian papers are limited to service and clearance letters. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the biometric national identity card to the form",
+              "body": "The name and number on the biometric national identity card must match the National service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National service certificate receipt before you leave Algiers. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
